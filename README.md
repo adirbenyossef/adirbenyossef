@@ -1,22 +1,59 @@
-# 💫 About Me:
-Developer with a passion for scalable architecture, AI-driven innovation, and cloud-native solutions.
+<div align="center">
+
+<a href="https://adirbenyossef.github.io/adirbenyossef/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/face-hero-still.webp"><img src="assets/face-hero.webp" width="440" alt="Ash's face. A hand pulls his cheek, a fly lands on his nose, and he gets poked until he sees stars."></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="520" alt="Hi, I'm Ash. I make AI simple."></picture>
+
+Founder of [Abagraph Labs](https://abagraph.com/contact)
+
+</div>
+
+## What have you got for me?
+
+<details open>
+<summary><b>My team loses hours on boring work</b></summary>
 <br>
+<a href="https://adirbenyossef.github.io/adirbenyossef/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/face-eyeroll-still.webp"><img src="assets/face-eyeroll.webp" width="150" align="left" alt="Ash rolling his eyes"></picture></a>
 
+**Bring:** one task your team repeats every week.<br>**Get:** a straight answer on whether AI can do it. 30 minutes, free.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/adir-ben-yosef-a91755177) 
+<a href="https://calendly.com/ash-abagraph/30min"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-call-dark.svg"><img src="assets/btn-call-light.svg" height="48" alt="Book a 30 min call"></picture></a>
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![YAML](https://img.shields.io/badge/yaml-%23ffffff.svg?style=for-the-badge&logo=yaml&logoColor=151515) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![Apollo-GraphQL](https://img.shields.io/badge/-ApolloGraphQL-311C87?style=for-the-badge&logo=apollo-graphql) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Datadog](https://img.shields.io/badge/datadog-%23632CA6.svg?style=for-the-badge&logo=datadog&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nx](https://img.shields.io/badge/nx-143055?style=for-the-badge&logo=nx&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![RxJS](https://img.shields.io/badge/rxjs-%23B7178C.svg?style=for-the-badge&logo=reactivex&logoColor=white) ![Zod](https://img.shields.io/badge/zod-%233068b7.svg?style=for-the-badge&logo=zod&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Storybook](https://img.shields.io/badge/-Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white) ![Confluence](https://img.shields.io/badge/confluence-%23172BF4.svg?style=for-the-badge&logo=confluence&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![ElasticSearch](https://img.shields.io/badge/-ElasticSearch-005571?style=for-the-badge&logo=elasticsearch) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=adirbenyossef&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=adirbenyossef&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=adirbenyossef&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<br clear="left">
+</details>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=adirbenyossef&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<details>
+<summary><b>I'm stuck on something with AI</b></summary>
+<br>
+<a href="https://adirbenyossef.github.io/adirbenyossef/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/face-shifty-still.webp"><img src="assets/face-shifty.webp" width="150" align="left" alt="Ash looking left and right"></picture></a>
 
----
-[![](https://visitcount.itsvg.in/api?id=adirbenyossef&icon=0&color=0)](https://visitcount.itsvg.in)
+**Bring:** two lines. What you're building, and where you're stuck.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<a href="mailto:ash@abagraph.com?subject=Quick%20question&body=Hi%20Ash%2C%0A%0AWhat%20I%27m%20building%3A%0A%0AWhere%20I%27m%20stuck%3A%0A"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" height="48" alt="Email me"></picture></a>
+
+<br clear="left">
+</details>
+
+<details>
+<summary><b>Your open source broke</b></summary>
+<br>
+<a href="https://adirbenyossef.github.io/adirbenyossef/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/face-ko-still.webp"><img src="assets/face-ko.webp" width="150" align="left" alt="Ash dizzy, with stars around his head"></picture></a>
+
+**Bring:** what you ran, and what you saw.
+
+Open an issue: [coralogix-mcp](https://github.com/adirbenyossef/coralogix-mcp/issues) · [nvmcp](https://github.com/adirbenyossef/nvmcp/issues) · [mockli](https://github.com/adirbenyossef/mockli/issues)
+
+<br clear="left">
+</details>
+
+<details>
+<summary><b>Just saying hi</b></summary>
+<br>
+<a href="https://adirbenyossef.github.io/adirbenyossef/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/face-whistle-still.webp"><img src="assets/face-whistle.webp" width="150" align="left" alt="Ash whistling"></picture></a>
+
+**Bring:** nothing. Hi is enough.
+
+<a href="https://www.linkedin.com/in/ash-adir/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" height="48" alt="LinkedIn"></picture></a>
+
+<br clear="left">
+</details>
