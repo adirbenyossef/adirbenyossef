@@ -1,5 +1,6 @@
 # 💫 About Me:
-Senior Backend Developer with a passion for scalable architecture, AI-driven innovation, and cloud-native solutions. At Guesty, I lead the creation of new AI tools and refactor legacy systems into modular microservices, empowering property managers with cutting-edge technology. Experienced in TypeScript, Java, AWS, and modern backend patterns, I thrive on building robust, maintainable systems that drive business impact.<br>
+Developer with a passion for scalable architecture, AI-driven innovation, and cloud-native solutions.
+<br>
 
 
 ## 🌐 Socials:
