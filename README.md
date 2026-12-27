@@ -1,42 +1,59 @@
 <div align="center">
 
-<a href="https://abagraph.com/contact"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="430" alt="Hi, I'm Ash. I make AI simple. Founder of Abagraph Labs. I build AI that runs in production."></picture></a>
-<a href="https://abagraph.com/contact"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/ash-still.webp"><img src="assets/ash.webp" width="310" alt="Photo of Ash smiling, with a speech bubble: Psst. Pull my face."></picture></a>
+<a href="https://abagraph.com/contact"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/face-hero-still.webp"><img src="assets/face-hero.webp" width="440" alt="Ash's face. A hand pulls his cheek, a fly lands on his nose, and he gets poked until he sees stars."></picture></a>
 
-<a href="https://calendly.com/ash-abagraph/30min"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-call-dark.svg"><img src="assets/btn-call-light.svg" height="48" alt="Book a 30 min call"></picture></a>&nbsp;
-<a href="mailto:ash@abagraph.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" height="48" alt="Email me"></picture></a>&nbsp;
-<a href="https://www.linkedin.com/in/ash-adir/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" height="48" alt="LinkedIn"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="520" alt="Hi, I'm Ash. I make AI simple."></picture>
+
+Founder of [Abagraph Labs](https://abagraph.com/contact)
 
 </div>
 
+## What have you got for me?
+
+<details open>
+<summary><b>My team loses hours on boring work</b></summary>
 <br>
+<a href="https://abagraph.com/contact"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/face-eyeroll-still.webp"><img src="assets/face-eyeroll.webp" width="150" align="left" alt="Ash rolling his eyes"></picture></a>
 
-## What I'm building
+**Bring:** one task your team repeats every week.<br>**Get:** a straight answer on whether AI can do it. 30 minutes, free.
 
-**[abagraph](https://abagraph.com)** is a memory database for AI agents. It remembers what was true, when it was true, and where it came from. Written in Rust, works over MCP and REST.
+<a href="https://calendly.com/ash-abagraph/30min"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-call-dark.svg"><img src="assets/btn-call-light.svg" height="48" alt="Book a 30 min call"></picture></a>
 
-**[Abagraph Labs](https://abagraph.com/contact)** finds where a team loses hours, then builds private AI automation on its own data.
+<br clear="left">
+</details>
 
-## Open source
+<details>
+<summary><b>I'm stuck on something with AI</b></summary>
+<br>
+<a href="https://abagraph.com/contact"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/face-shifty-still.webp"><img src="assets/face-shifty.webp" width="150" align="left" alt="Ash looking left and right"></picture></a>
 
-- **[coralogix-mcp](https://github.com/adirbenyossef/coralogix-mcp)**: Ask Claude or Cursor about your Coralogix logs.
-- **[nvmcp](https://github.com/adirbenyossef/nvmcp)**: Like nvm, but for MCP servers. Install, tag and switch.
-- **[mockli](https://github.com/adirbenyossef/mockli)**: Chainable test mocks for TypeScript. Zero dependencies.
+**Bring:** two lines. What you're building, and where you're stuck.
 
-## Where I've been
+<a href="mailto:ash@abagraph.com?subject=Quick%20question&body=Hi%20Ash%2C%0A%0AWhat%20I%27m%20building%3A%0A%0AWhere%20I%27m%20stuck%3A%0A"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" height="48" alt="Email me"></picture></a>
 
-8 years in Israeli tech.
+<br clear="left">
+</details>
 
-- **PayZen**: led the AI development process, with AI systems in production.
-- **Guesty**: led AI tools.
-- **WalkMe**: 6 years on systems for millions of users.
-- **Fiverr**
+<details>
+<summary><b>Your open source broke</b></summary>
+<br>
+<a href="https://abagraph.com/contact"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/face-ko-still.webp"><img src="assets/face-ko.webp" width="150" align="left" alt="Ash dizzy, with stars around his head"></picture></a>
 
-## What I ship with
+**Bring:** what you ran, and what you saw.
 
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/tools-narrow-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/tools-narrow-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg">
-  <img src="assets/tools-light.svg" width="100%" alt="Claude Code, Agent SDK, MCP servers, Node.js, TypeScript, Python, Rust, LangGraph, OpenAI, Langfuse, Temporal, Datadog, AWS, Docker">
-</picture>
+Open an issue: [coralogix-mcp](https://github.com/adirbenyossef/coralogix-mcp/issues) · [nvmcp](https://github.com/adirbenyossef/nvmcp/issues) · [mockli](https://github.com/adirbenyossef/mockli/issues)
+
+<br clear="left">
+</details>
+
+<details>
+<summary><b>Just saying hi</b></summary>
+<br>
+<a href="https://abagraph.com/contact"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/face-whistle-still.webp"><img src="assets/face-whistle.webp" width="150" align="left" alt="Ash whistling"></picture></a>
+
+**Bring:** nothing. Hi is enough.
+
+<a href="https://www.linkedin.com/in/ash-adir/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" height="48" alt="LinkedIn"></picture></a>
+
+<br clear="left">
+</details>
