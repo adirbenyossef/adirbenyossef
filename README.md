@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://abagraph.com/contact"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/face-hero-still.webp"><img src="assets/face-hero.webp" width="440" alt="Ash's face. A hand pulls his cheek, a fly lands on his nose, and he gets poked until he sees stars."></picture></a>
+<a href="https://adirbenyossef.github.io/adirbenyossef/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/face-hero-still.webp"><img src="assets/face-hero.webp" width="440" alt="Ash's face. A hand pulls his cheek, a fly lands on his nose, and he gets poked until he sees stars."></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="520" alt="Hi, I'm Ash. I make AI simple."></picture>
 
@@ -13,7 +13,7 @@ Founder of [Abagraph Labs](https://abagraph.com/contact)
 <details open>
 <summary><b>My team loses hours on boring work</b></summary>
 <br>
-<a href="https://abagraph.com/contact"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/face-eyeroll-still.webp"><img src="assets/face-eyeroll.webp" width="150" align="left" alt="Ash rolling his eyes"></picture></a>
+<a href="https://adirbenyossef.github.io/adirbenyossef/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/face-eyeroll-still.webp"><img src="assets/face-eyeroll.webp" width="150" align="left" alt="Ash rolling his eyes"></picture></a>
 
 **Bring:** one task your team repeats every week.<br>**Get:** a straight answer on whether AI can do it. 30 minutes, free.
 
@@ -25,7 +25,7 @@ Founder of [Abagraph Labs](https://abagraph.com/contact)
 <details>
 <summary><b>I'm stuck on something with AI</b></summary>
 <br>
-<a href="https://abagraph.com/contact"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/face-shifty-still.webp"><img src="assets/face-shifty.webp" width="150" align="left" alt="Ash looking left and right"></picture></a>
+<a href="https://adirbenyossef.github.io/adirbenyossef/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/face-shifty-still.webp"><img src="assets/face-shifty.webp" width="150" align="left" alt="Ash looking left and right"></picture></a>
 
 **Bring:** two lines. What you're building, and where you're stuck.
 
@@ -37,7 +37,7 @@ Founder of [Abagraph Labs](https://abagraph.com/contact)
 <details>
 <summary><b>Your open source broke</b></summary>
 <br>
-<a href="https://abagraph.com/contact"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/face-ko-still.webp"><img src="assets/face-ko.webp" width="150" align="left" alt="Ash dizzy, with stars around his head"></picture></a>
+<a href="https://adirbenyossef.github.io/adirbenyossef/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/face-ko-still.webp"><img src="assets/face-ko.webp" width="150" align="left" alt="Ash dizzy, with stars around his head"></picture></a>
 
 **Bring:** what you ran, and what you saw.
 
@@ -49,7 +49,7 @@ Open an issue: [coralogix-mcp](https://github.com/adirbenyossef/coralogix-mcp/is
 <details>
 <summary><b>Just saying hi</b></summary>
 <br>
-<a href="https://abagraph.com/contact"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/face-whistle-still.webp"><img src="assets/face-whistle.webp" width="150" align="left" alt="Ash whistling"></picture></a>
+<a href="https://adirbenyossef.github.io/adirbenyossef/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/face-whistle-still.webp"><img src="assets/face-whistle.webp" width="150" align="left" alt="Ash whistling"></picture></a>
 
 **Bring:** nothing. Hi is enough.
 
